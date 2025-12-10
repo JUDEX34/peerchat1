@@ -1,0 +1,6 @@
+{
+  "username": "peer",
+  "host": "127.0.0.1",
+  "port": 5000,
+  "buffer_size": 4096
+}

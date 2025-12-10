@@ -1,0 +1,12 @@
+[
+  {
+    "host": "127.0.0.1",
+    "port": 5000,
+    "username": "alice"
+  },
+  {
+    "host": "127.0.0.1",
+    "port": 5003,
+    "username": "jude"
+  }
+]
